@@ -1,0 +1,3 @@
+External libraries: None
+
+The firmware uses the Arduino framework and built-in functions only, including pinMode(), digitalWrite(), pulseIn(), millis(), tone(), noTone(), and Serial.
